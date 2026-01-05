@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payphone - Cajita de Pagos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Fondo animado -->
+        <div class="animated-bg">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+
+        <!-- Contenedor principal -->
+        <div class="payment-box">
+            <!-- Header -->
+            <div class="header">
+                <div class="logo">
+                    <span class="logo-icon">💳</span>
+                    <span class="logo-text">Payphone</span>
+                </div>
+            </div>
+
+            <!-- Contenido -->
+            <div class="content">
+                <!-- Producto -->
+                <div class="product-section">
+                    <div class="product-image">
+                        <div class="product-icon">🛍️</div>
+                    </div>
+                    <h2 class="product-title">Compra Especial</h2>
+                    <p class="product-description">Acceso premium a contenido exclusivo. Disfruta de beneficios ilimitados y actualizaciones instantáneas.</p>
+                </div>
+
+                <!-- Detalles de pago -->
+                <div class="payment-details">
+                    <div class="detail-row">
+                        <span class="detail-label">Subtotal</span>
+                        <span class="detail-value">$1.00</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Impuestos</span>
+                        <span class="detail-value">$0.00</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="detail-row total">
+                        <span class="detail-label">Total</span>
+                        <span class="detail-value total-amount">$1.00</span>
+                    </div>
+                </div>
+
+                <!-- Información de seguridad -->
+                <div class="security-info">
+                    <span class="security-icon">🔒</span>
+                    <span class="security-text">Pago seguro y encriptado</span>
+                </div>
+
+                <!-- Botón de pago -->
+                <button id="btn-pago" class="payment-btn">
+                    <span class="btn-text">Pagar Ahora</span>
+                    <span class="btn-amount">$1.00</span>
+                </button>
+
+                <!-- Opciones alternativas eliminadas -->
+
+                <!-- Métodos de pago -->
+                <div class="payment-methods">
+                    <p class="methods-label">Métodos de pago disponibles:</p>
+                    <div class="methods-icons">
+                        <div class="method-icon">💳</div>
+                        <div class="method-icon">📱</div>
+                        <div class="method-icon">🏦</div>
+                    </div>
+                </div>
+
+                <!-- Términos -->
+                <p class="terms">Al continuar, aceptas nuestros términos y condiciones</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>© 2025 Payphone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+
+        <!-- Indicador de carga -->
+        <div id="loading" class="loading-spinner hidden">
+            <div class="spinner"></div>
+            <p>Procesando pago...</p>
+        </div>
+
+        <!-- Modal QR eliminado -->
+
+        <!-- Notificación -->
+        <div id="notification" class="notification hidden"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
+    <script src="https://davidshimjs.github.io/qrcodejs/qrcode.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
